@@ -1,0 +1,9 @@
+# Local versioned backups — the canonical file in the repo is index.html.
+# Each release is captured as a git tag (e.g. v13.10) instead of a dated filename.
+english-1000-plan-v*.html
+
+# OS / editor cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
